@@ -1,12 +1,11 @@
 # ABZT Validation — Simulation & Benchmark Code
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/USERNAME/abzt-validation/blob/main/abzt_validation_simulation.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/usamrf/abzt-validation/blob/main/abzt_validation_simulation.ipynb)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
 
-> Replace `USERNAME` and the Zenodo DOI after creating the repository and the
-> first release — see [`docs/ZENODO_SETUP.md`](docs/ZENODO_SETUP.md).
+> Replace the Zenodo DOI badge above after publishing the first release — see [`ZENODO_SETUP.md`](ZENODO_SETUP.md).
 
 This repository contains the simulation and benchmark code that reproduces
 every figure and table in the experimental validation section of:
@@ -40,7 +39,7 @@ framework:
 
 Example output (Figure 9 of the paper — closed-loop risk trajectories):
 
-![Risk trajectories](docs/example_risk_trajectories.png)
+![Risk trajectories](example_risk_trajectories.png)
 
 ## Quick start
 
@@ -51,7 +50,7 @@ outputs downloads when the run completes (≈1–2 minutes).
 **Local:**
 
 ```bash
-git clone https://github.com/USERNAME/abzt-validation.git
+git clone https://github.com/usamrf/abzt-validation.git
 cd abzt-validation
 pip install -r requirements.txt
 python abzt_validation_simulation.py
