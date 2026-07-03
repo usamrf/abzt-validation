@@ -3,17 +3,13 @@
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/usamrf/abzt-validation/blob/main/abzt_validation_simulation.ipynb)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
-
-> Replace the Zenodo DOI badge above after publishing the first release — see [`ZENODO_SETUP.md`](ZENODO_SETUP.md).
 
 This repository contains the simulation and benchmark code that reproduces
-every figure and table in the experimental validation section of:
-
-> N. Almubarak, S. Alamri, S. Alasmarai, A. Alsumayt *et al.*,
-> "Adaptive Behavioral Zero Trust Framework with Dynamic Encryption
-> Coordination for Real-Time Smart CCTV Streaming," *Sensors*, 2026.
-> DOI: 10.3390/xxxxx *(update after acceptance)*
+every figure and table in the experimental validation section of the
+manuscript *"Adaptive Behavioral Zero Trust Framework with Dynamic
+Encryption Coordination for Real-Time Smart CCTV Streaming"*
+(under review, 2026). The full author list, venue, and article DOI will be
+added upon publication.
 
 ## What it does
 
@@ -101,8 +97,10 @@ parameters — deployments may retune them.
 
 ## How to cite
 
-Cite the paper (see `CITATION.cff` / the *Cite this repository* button on
-GitHub) and, for the code itself, the archived Zenodo release DOI.
+Until the article is published, cite the archived Zenodo release of this
+code (the DOI badge will be added here after the first release — see
+[`ZENODO_SETUP.md`](ZENODO_SETUP.md)). The article citation will be added
+upon publication.
 
 ## License
 
