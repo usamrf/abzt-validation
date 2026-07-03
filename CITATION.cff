@@ -1,37 +1,12 @@
 cff-version: 1.2.0
-message: "If you use this code, please cite both the software and the paper below."
+message: "If you use this code, please cite the archived Zenodo release. The associated article citation will be added upon publication."
 title: "ABZT Validation: simulation and benchmark code for the Adaptive Behavioral Zero Trust Framework"
 type: software
 version: 1.0.0
 date-released: 2026-07-04
 license: MIT
-repository-code: "https://github.com/USERNAME/abzt-validation"   # update after creating the repo
-doi: 10.5281/zenodo.XXXXXXX                                      # update after the Zenodo release
+repository-code: "https://github.com/usamrf/abzt-validation"
+# doi: 10.5281/zenodo.XXXXXXX   # uncomment and fill in after the first Zenodo release
 authors:
-  - family-names: Almubarak
-    given-names: Nehal
-    orcid: "https://orcid.org/0009-0003-9461-4731"
-  - family-names: Alamri
-    given-names: Sara
-  - family-names: Alasmarai
-    given-names: Salwa
-  - family-names: Alsumayt
-    given-names: Albandari
-    orcid: "https://orcid.org/0000-0002-2137-260X"
-  # - family-names: <add the contributing author here once authorship is agreed>
-  #   given-names: <...>
-preferred-citation:
-  type: article
-  title: "Adaptive Behavioral Zero Trust Framework with Dynamic Encryption Coordination for Real-Time Smart CCTV Streaming"
-  authors:
-    - family-names: Almubarak
-      given-names: Nehal
-    - family-names: Alamri
-      given-names: Sara
-    - family-names: Alasmarai
-      given-names: Salwa
-    - family-names: Alsumayt
-      given-names: Albandari
-  journal: "Sensors"          # update to the final venue
-  year: 2026
-  doi: 10.3390/xxxxx          # update after acceptance
+  - name: "The ABZT Framework Authors"   # replace with the agreed author list before the Zenodo release
+# preferred-citation: to be added upon acceptance of the associated article
