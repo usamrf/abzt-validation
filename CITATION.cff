@@ -1,12 +1,31 @@
+# Author attribution is intentionally generic pending final agreement on the
+# manuscript author list. Once authorship is settled: (1) replace the entity
+# below with the agreed individual authors (family-names, given-names,
+# affiliation, orcid), (2) mirror the same list in the Zenodo record metadata
+# (Edit on zenodo.org — no new version or DOI needed), then remove this note.
 cff-version: 1.2.0
-message: "If you use this code, please cite the archived Zenodo release. The associated article citation will be added upon publication."
+message: "If you use this software, please cite it as below."
 title: "ABZT Validation: simulation and benchmark code for the Adaptive Behavioral Zero Trust Framework"
 type: software
-version: 1.0.0
-date-released: 2026-07-04
+authors:
+  - name: "The ABZT Framework Authors"
+version: "1.0.0"
+doi: 10.5281/zenodo.21182099
+date-released: "2026-07-04"  # keep the date of the v1.0.0 release; adjust if yours differs
 license: MIT
 repository-code: "https://github.com/usamrf/abzt-validation"
-# doi: 10.5281/zenodo.XXXXXXX   # uncomment and fill in after the first Zenodo release
-authors:
-  - name: "The ABZT Framework Authors"   # replace with the agreed author list before the Zenodo release
-# preferred-citation: to be added upon acceptance of the associated article
+keywords:
+  - zero trust
+  - smart CCTV
+  - behavioral analytics
+  - dynamic encryption
+  - wireless sensor networks
+  - simulation
+preferred-citation:
+  type: software
+  title: "ABZT Validation: simulation and benchmark code for the Adaptive Behavioral Zero Trust Framework (v1.0.0)"
+  authors:
+    - name: "The ABZT Framework Authors"
+  doi: 10.5281/zenodo.21182099
+  year: 2026
+# The journal-article citation will replace preferred-citation upon publication.
