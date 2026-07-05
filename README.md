@@ -96,11 +96,15 @@ interval, session counts, and attack severity ranges. They are calibration
 parameters — deployments may retune them.
 
 ## How to cite
+Until the article is published, cite the archived code release:
 
-Until the article is published, cite the archived Zenodo release of this
-code (the DOI badge will be added here after the first release — see
-[`ZENODO_SETUP.md`](ZENODO_SETUP.md)). The article citation will be added
-upon publication.
+> The ABZT Framework Authors. *ABZT Validation: simulation and benchmark code
+> for the Adaptive Behavioral Zero Trust Framework* (v1.0.0). Zenodo, 2026.
+> https://doi.org/10.5281/zenodo.21182099
+
+The article citation, with the final author list, will be added upon
+publication.
+
 
 ## License
 
